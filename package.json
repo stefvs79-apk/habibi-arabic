@@ -1,7 +1,7 @@
 {
   "name": "habibi-arabic-android",
-  "version": "2.0.0",
-  "description": "Habibi (\u062d\u064e\u0628\u0650\u064a\u0628\u0650\u064a) Definitive Arabic Language Tutor \u2014 Android Capacitor + Offline Translation + SQLite + TTS",
+  "version": "9.0.0",
+  "description": "Habibi by SvS Studios \u2014 Street & Scholar Arabic Tutor (Cairo, Levant, Dubai/Gulf & Formal MSA)",
   "private": true,
   "scripts": {
     "seed:db": "python3 database/habibi_etl_and_fsrs_engine.py",
@@ -21,5 +21,6 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^6.1.2"
-  }
+  },
+  "author": "SvS Studios"
 }
