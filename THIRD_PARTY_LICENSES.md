@@ -1,6 +1,6 @@
-# Third-Party Open-Source & SDK Notices for Habibi (حَبِيبِي)
+# Third-Party Open-Source & SDK Notices for Habibi (حَبِيبِي) by SvS Studios
 
-All Habibi application code, lesson scripts, mnemonics, root exercises, 320 tridialectal vocabulary items, and 10 roleplay dialogues are original works created for Habibi.
+All *Habibi* application code, lesson flows, mnemonics, 40 root paradigms, 1,300 four-register vocabulary lemmas (5,200 Cairo, Levantine, Gulf & MSA forms), 12 syntax blueprints, 16 graded passages, 22 roleplay dialogues, 40 vector handwriting stroke-order templates, 50 Stage-Gate exam questions, custom sandstone calligraffiti artwork, and original Desert Call splash composition are original proprietary works created by **SvS Studios**, with zero GPL/copyleft datasets or third-party language-app courseware.
 
 The application integrates the following commercially permissive open-source libraries, fonts, and SDKs:
 
@@ -21,7 +21,7 @@ Licensed under the MIT License.
 
 ## 4. Capawesome Capacitor ML Kit Translation Wrapper — MIT License
 - `@capacitor-mlkit/translation` — Copyright (c) Henning Kerstan / Capawesome (`https://capawesome.io/`) (MIT License)
-- Wraps the Android on-device ML Kit Translate SDK (`com.google.mlkit:translate`), governed by the ML Kit Terms of Service (`https://developers.google.com/ml-kit/terms`).
+- Wraps the Android on-device ML Kit Translate SDK (`com.google.mlkit:translate`), governed by the Google ML Kit Terms of Service (`https://developers.google.com/ml-kit/terms`).
 
 ## 5. Tailwind CSS — MIT License
 Copyright (c) Tailwind Labs, Inc. (`https://tailwindcss.com/`) (MIT License)

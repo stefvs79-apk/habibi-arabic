@@ -1,6 +1,6 @@
 {
   "name": "habibi-arabic-android",
-  "version": "11.1.0",
+  "version": "12.0.0",
   "description": "Habibi by SvS Studios \u2014 Street & Scholar Arabic Tutor (Cairo, Levant, Dubai/Gulf & Formal MSA)",
   "private": true,
   "scripts": {
@@ -17,7 +17,8 @@
     "@capacitor/android": "^6.1.2",
     "@capacitor/core": "^6.1.2",
     "@capacitor/splash-screen": "^6.0.0",
-    "@capacitor-community/speech-recognition": "^6.0.0"
+    "@capacitor-community/speech-recognition": "^6.0.0",
+    "@capacitor/app": "^6.0.1"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.1.2"

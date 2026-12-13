@@ -1,7 +1,7 @@
 # =============================================================================
 # Habibi (حَبِيبِي) — Automated Android APK CI/CD Pipeline (v2.0)
 # Includes:
-#   - Pre-seeded 320-word Habibi SQLite Database (@capacitor-community/sqlite)
+#   - Pre-seeded 1,300-lemma Habibi SQLite Database (@capacitor-community/sqlite)
 #   - Native Android Arabic Text-to-Speech (@capacitor-community/text-to-speech)
 #   - Official Google ML Kit On-Device Translation (@capacitor-mlkit/translation)
 #   - Custom Habibi Adaptive App Icons & Splash Screen (@capacitor/assets)
@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Generate & Verify Pre-Seeded Habibi SQLite Database (28 Letters + 320 Words)
+      - name: Generate & Verify Pre-Seeded Habibi SQLite Database (28 Letters + 1,300 Lemmas)
         run: |
           mkdir -p www/assets/databases
           python3 - << 'PY'
@@ -75,10 +75,15 @@ jobs:
           import pathlib
           m = pathlib.Path('android/app/src/main/AndroidManifest.xml')
           t = m.read_text()
+          import re as _re
           perm = '<uses-permission android:name=\"android.permission.RECORD_AUDIO\" />'
           if 'RECORD_AUDIO' not in t:
               t = t.replace('<application', perm + '\n    <application', 1)
-              m.write_text(t)
+          if 'android:allowBackup=' in t:
+              t = _re.sub(r'android:allowBackup=\"[^\"]*\"', 'android:allowBackup=\"true\"', t)
+          else:
+              t = t.replace('<application', '<application android:allowBackup=\"true\"', 1)
+          m.write_text(t)
           "
 
       - name: Build Debug APK (assembleDebug)
